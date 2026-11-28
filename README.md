@@ -1,4 +1,4 @@
-# Redactor
+Docshield
 
 Upload an image, PDF or Word file, review what was detected, adjust it, and download a copy with the sensitive data removed.
 
